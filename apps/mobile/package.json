@@ -73,6 +73,7 @@
     "@t3tools/mobile-review-diff-native": "file:./modules/t3-review-diff",
     "@t3tools/mobile-source-text": "file:./modules/t3-source-text",
     "@t3tools/mobile-terminal-native": "file:./modules/t3-terminal",
+    "@t3tools/mobile-watch": "file:./modules/t3-watch",
     "@t3tools/shared": "workspace:*",
     "@tabler/icons-react-native": "^3.44.0",
     "clsx": "^2.1.1",
@@ -139,6 +140,7 @@
   },
   "devDependencies": {
     "@babel/core": "^7.29.7",
+    "@bacons/apple-targets": "5.0.0",
     "@effect/platform-node": "catalog:",
     "@effect/vitest": "catalog:",
     "@pierre/trees": "1.0.0-beta.6",

@@ -1,0 +1,7 @@
+{
+  "platforms": ["apple"],
+  "apple": {
+    "modules": ["T3WatchModule"],
+    "podspecPath": "T3Watch.podspec"
+  }
+}
